@@ -1,0 +1,104 @@
+# =========================================================================
+# CustomOres configuration
+# =========================================================================
+
+# Enable verbose debug logging.
+debug: false
+
+# CustomModelData / model settings (used by ModelManager).
+custom-model-data:
+  enabled: true
+  # If true, the resource pack (models + textures) is generated automatically on startup.
+  auto-generate-pack: true
+  resource-pack-name: CustomOres
+
+# -------------------------------------------------------------------------
+# Ore world generation
+# -------------------------------------------------------------------------
+generation:
+  # Only chunks in this world get custom ores. This should be your Iris world.
+  world: IrisSigmaWorld
+  # Master switch for ore generation.
+  enabled: true
+
+# -------------------------------------------------------------------------
+# Custom ores
+#
+# Each ore entry:
+#   block-material : the vanilla block placed in the world (its appearance).
+#   drop-material  : the base item the ore drops (gets a custom texture via CustomModelData).
+#   custom-model-data : unique CustomModelData for the dropped item.
+#   color          : hex color used to procedurally generate the drop texture.
+#   min-y / max-y  : vertical range the ore can generate in.
+#   vein-size      : how many blocks per vein.
+#   veins-per-chunk: how many veins are attempted per chunk.
+#   spawn-chance   : chance (0.0 - 1.0) each vein actually spawns.
+#   xp             : experience dropped when mined.
+#   replaceable    : blocks that a vein is allowed to replace.
+# -------------------------------------------------------------------------
+ores:
+  ruby:
+    display-name: "&cRuby"
+    block-material: DEEPSLATE_REDSTONE_ORE
+    drop-material: PAPER
+    custom-model-data: 1001
+    color: "#E0115F"
+    min-y: -64
+    max-y: 30
+    vein-size: 5
+    veins-per-chunk: 4
+    spawn-chance: 0.35
+    xp: 3
+    replaceable: [STONE, DEEPSLATE, TUFF]
+  sapphire:
+    display-name: "&9Sapphire"
+    block-material: DEEPSLATE_LAPIS_ORE
+    drop-material: PAPER
+    custom-model-data: 1002
+    color: "#0F52BA"
+    min-y: -64
+    max-y: 20
+    vein-size: 5
+    veins-per-chunk: 4
+    spawn-chance: 0.30
+    xp: 3
+    replaceable: [STONE, DEEPSLATE, TUFF]
+  topaz:
+    display-name: "&6Topaz"
+    block-material: DEEPSLATE_GOLD_ORE
+    drop-material: PAPER
+    custom-model-data: 1003
+    color: "#FFC87C"
+    min-y: -40
+    max-y: 40
+    vein-size: 4
+    veins-per-chunk: 3
+    spawn-chance: 0.25
+    xp: 4
+    replaceable: [STONE, DEEPSLATE, TUFF]
+  amethyst_crystal:
+    display-name: "&5Amethyst Crystal"
+    block-material: DEEPSLATE_DIAMOND_ORE
+    drop-material: PAPER
+    custom-model-data: 1004
+    color: "#9966CC"
+    min-y: -64
+    max-y: 0
+    vein-size: 4
+    veins-per-chunk: 3
+    spawn-chance: 0.20
+    xp: 5
+    replaceable: [STONE, DEEPSLATE, TUFF]
+  onyx:
+    display-name: "&8Onyx"
+    block-material: DEEPSLATE_COAL_ORE
+    drop-material: PAPER
+    custom-model-data: 1005
+    color: "#353839"
+    min-y: -64
+    max-y: 60
+    vein-size: 6
+    veins-per-chunk: 5
+    spawn-chance: 0.40
+    xp: 2
+    replaceable: [STONE, DEEPSLATE, TUFF]

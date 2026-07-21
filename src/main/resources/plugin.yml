@@ -1,0 +1,20 @@
+name: CustomOres
+version: '${project.version}'
+main: com.customores.customores.CustomOresPlugin
+api-version: '1.21'
+author: Andrew
+description: Custom ores with world generation and automatic resource pack/texture generation.
+softdepend:
+  - Iris
+
+commands:
+  customores:
+    description: Main CustomOres command.
+    usage: /customores <reload|genpack|list|give>
+    aliases: [co, ores]
+    permission: customores.admin
+
+permissions:
+  customores.admin:
+    description: Access to all CustomOres admin commands.
+    default: op
